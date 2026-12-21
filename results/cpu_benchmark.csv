@@ -1,0 +1,4 @@
+Format,Mean total (ms),Median total (ms),P95 total (ms),Mean inference (ms),FPS (1 / mean total),mAP@50,mAP@50-95,CPU,Logical cores
+PyTorch (.pt),1535.8,1310.4,2991.0,1461.2,0.7,0.5533,0.3471,"Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",4
+ONNX (.onnx),399.3,389.6,472.3,384.3,2.5,0.531,0.338,"Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",4
+OpenVINO,508.3,485.3,774.6,494.8,2.0,0.531,0.338,"Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",4

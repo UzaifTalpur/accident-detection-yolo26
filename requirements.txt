@@ -1,0 +1,11 @@
+# Trained and exported with ultralytics 8.4.250, torch 2.14.1, Python 3.13 (Colab, Tesla T4)
+ultralytics>=8.4.0
+roboflow
+onnx
+onnxslim
+onnxruntime
+openvino
+pandas
+matplotlib
+seaborn
+scikit-learn

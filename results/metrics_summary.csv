@@ -1,0 +1,10 @@
+Metric,Value
+Precision,0.6174
+Recall,0.574
+F1 Score,0.5949
+mAP@50,0.5533
+mAP@50-95,0.3471
+MSE (Box Count),1.9971
+RMSE (Box Count),1.4132
+MAE (Box Count),0.8289
+R² (Box Count),-0.0938

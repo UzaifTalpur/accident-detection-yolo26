@@ -1,0 +1,4 @@
+Format,mAP@50,mAP@50-95,Precision,Recall,Test Time (s)
+PyTorch (.pt),0.5533,0.3471,0.6174,0.574,7.86
+ONNX (.onnx),0.531,0.338,0.5864,0.5639,98.17
+OpenVINO,0.531,0.338,0.5864,0.5639,89.97

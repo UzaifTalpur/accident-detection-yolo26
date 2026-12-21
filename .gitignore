@@ -1,0 +1,19 @@
+# Model weights go in GitHub Releases, not in git
+weights/*
+!weights/README.md
+
+# Dataset and run outputs
+data/
+runs/
+*.cache
+
+# Secrets
+.env
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
