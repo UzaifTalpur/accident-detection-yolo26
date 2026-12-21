@@ -1,6 +1,6 @@
-# Accident vs non-accident detection on low-quality CCTV (YOLO26s)
+# Accident vs non-accident detection on low-quality traffic footage (YOLO26s)
 
-A small experiment: fine-tune YOLO26s to find accident and non-accident vehicles in grainy CCTV images, check it on a held-out test split, export it to ONNX and OpenVINO, and compare against a model trained on the same data with Roboflow's own training service.
+A small experiment: fine-tune YOLO26s to find accident and non-accident vehicles in grainy traffic-camera and dashcam frames, check it on a held-out test split, export it to ONNX and OpenVINO, and compare against a model trained on the same data with Roboflow's own training service.
 
 This is a baseline. The numbers are modest and I've reported them as they came out.
 
@@ -88,7 +88,7 @@ Plots are in [`results/plots`](results/plots): training curves, PR/F1 curves, co
 
 [Accident and Non-accident label Image Dataset](https://universe.roboflow.com/accident-and-nonaccident/accident-and-non-accident-label-image-dataset), version 14, published on Roboflow Universe by the "Accident and Nonaccident" workspace under a Public Domain license. I did not collect or label it.
 
-- 1,485 source images, mostly low-resolution CCTV frames.
+- 1,485 source images: low-resolution frames from roadside CCTV and dashcam videos, many of them re-encoded clips with watermarks and timestamps.
 - Version 14 has 3,092 images: train 2,415 / valid 338 / test 339.
 - Preprocessing: resized to fit 640×640 with black edges.
 - Augmentation (train only, 3 outputs per source image): horizontal flip, 5% grayscale, brightness ±20%.
